@@ -1,0 +1,21 @@
+{
+  "name": "DK-OS · Donat Kryeziu",
+  "short_name": "DK-OS",
+  "description": "The interactive CV of Donat Kryeziu, CIT student at RIT Kosovo working towards cloud and cybersecurity. A desktop, a server console, a one-page CV and hands-on security games.",
+  "start_url": "../?app=1",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#04060a",
+  "theme_color": "#04060a",
+  "icons": [
+    { "src": "app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Quick CV", "short_name": "CV", "url": "../#cv", "icons": [{ "src": "app-icon-192.png", "sizes": "192x192" }] },
+    { "name": "On-Call: fix a broken server", "short_name": "On-Call", "url": "../#oncall", "icons": [{ "src": "app-icon-192.png", "sizes": "192x192" }] },
+    { "name": "Hardening Lab", "short_name": "Lab", "url": "../#lab", "icons": [{ "src": "app-icon-192.png", "sizes": "192x192" }] },
+    { "name": "Text console", "short_name": "Console", "url": "../#console", "icons": [{ "src": "app-icon-192.png", "sizes": "192x192" }] }
+  ]
+}
