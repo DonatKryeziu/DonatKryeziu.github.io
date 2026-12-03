@@ -69,6 +69,7 @@ const I: Record<string, string> = {
   experience: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4"/><path d="M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4"/><path d="M8.5 20h7"/>',
   projects: '<rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><path d="M16.5 13.5v6M13.5 16.5h6"/>',
   timeline: '<circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/>',
+  certificates: '<rect x="3.5" y="4.5" width="17" height="12" rx="1.6"/><path d="M7 8.5h10M7 11.5h6"/><circle cx="16" cy="16.5" r="2.6"/><path d="M14.6 18.6l-.8 3 2.2-1 2.2 1-.8-3"/>',
   classic: '<path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20z"/><path d="M14 3.5V8h4"/><path d="M10 12h5M10 15.5h5"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
   note: '<path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20z"/><path d="M14 3.5V8h4"/>',
@@ -103,6 +104,7 @@ const TILE: Record<string, [string, string, string]> = {
   experience: ["#ff73da", "#7b2fe6", "#ffffff"],
   projects: ["#4fe8c6", "#1269a6", "#ffffff"],
   timeline: ["#86d8ff", "#5b5be8", "#ffffff"],
+  certificates: ["#ffd86b", "#c8860a", "#2a1a00"],
   classic: ["#4a5568", "#1d2430", "#e2e8f0"],
   note: ["#e8eef6", "#9aa9bd", "#1b2330"],
   cv: ["#ffffff", "#c7d2e0", "#0b1220"],
@@ -1516,6 +1518,7 @@ export function mountDKOS(opts: DKOSOptions): DKOSHandle {
     experience: { name: "ICDC 2026", open: () => void openNoteByKey("cyber-defense-competition", "icdc") },
     projects: { name: "Projects", open: () => void openNoteByKey("projects") },
     timeline: { name: "Timeline", open: () => void openNoteByKey("timeline") },
+    certificates: { name: "Certificates", open: () => void openNoteByKey("certificates") },
     arch: { name: "How it's built", open: openArch },
     contact: { name: "Contact", open: openContact },
     monitor: { name: "System Monitor", open: openMonitor },
@@ -1567,7 +1570,7 @@ export function mountDKOS(opts: DKOSOptions): DKOSHandle {
   }
 
   // ------------------------------------------------------------ desktop icons
-  const DESK = ["about", "cv", "story", "oncall", "experience", "soc", "lab", "patch", "terminal", "files", "skills", "projects", "timeline", "arch", "contact"]
+  const DESK = ["about", "cv", "story", "oncall", "experience", "soc", "lab", "patch", "terminal", "files", "skills", "projects", "timeline", "certificates", "arch", "contact"]
   const DESK_LABEL: Record<string, string> = {
     about: "README",
     cv: "Quick CV",
@@ -1582,6 +1585,7 @@ export function mountDKOS(opts: DKOSOptions): DKOSHandle {
     skills: "Skills",
     projects: "Projects",
     timeline: "Timeline",
+    certificates: "Certificates",
     arch: "How it's built",
     contact: "Contact",
   }
